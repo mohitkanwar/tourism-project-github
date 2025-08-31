@@ -90,8 +90,8 @@ jobs:
           MODEL_REPO  = os.environ["MODEL_REPO"]
 
           ds = load_dataset("csv", data_files={
-              "train": f"hf://datasets/{DATASET_REPO}/data/train_clean.csv",
-              "test":  f"hf://datasets/{DATASET_REPO}/data/test_clean.csv",
+              "train": f"hf://datasets/{DATASET_REPO}/train_clean.csv",
+              "test":  f"hf://datasets/{DATASET_REPO}/test_clean.csv",
           })
           train = ds["train"].to_pandas()
           test  = ds["test"].to_pandas()
